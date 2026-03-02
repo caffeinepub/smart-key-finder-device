@@ -1,0 +1,77 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-03-02T15:02:45.742Z",
+  "summary": "The diff implements a comprehensive dark cinematic landing page for Smart Key Finder with all major sections (Hero, Problem, Solution, HowItWorks, Pricing, FutureScope, Credits, Navbar). All nine requirements appear to be addressed. Minor observations: the Credits section assigns roles to team members (not specified in the build request), and a comparison note with Apple AirTag/Tile Pro prices was added without being requested. These are small additions rather than violations. All required text content, images, features, and styling match the spec.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Team member roles added to Credits section ('Co-Founder & Hardware Lead', 'Co-Founder & Software Lead', 'Co-Founder & Product Design')",
+      "reason": "The build request only asked to display the three names under 'Built By' with no mention of roles or titles.",
+      "evidence": [
+        "frontend/src/components/Credits.tsx"
+      ]
+    },
+    {
+      "description": "Competitor price comparison note referencing Apple AirTag and Tile Pro with specific prices",
+      "reason": "The Pricing section requirement only specified displaying the price and the descriptor 'Affordable alternative to expensive trackers.' No competitor comparison copy was requested.",
+      "evidence": [
+        "frontend/src/components/Pricing.tsx"
+      ]
+    },
+    {
+      "description": "Pricing section includes a perks checklist with items like 'Free companion mobile app', 'No subscription fees ever', 'Long-lasting CR2032 battery'",
+      "reason": "No perks or checklist items were specified in REQ-6; only the price and the short descriptor text were requested.",
+      "evidence": [
+        "frontend/src/components/Pricing.tsx"
+      ]
+    },
+    {
+      "description": "Internet Identity authentication hooks and actor/query client infrastructure included in main.tsx and hooks",
+      "reason": "The build request explicitly states 'No user authentication or login' as a non-goal and the page is purely static frontend. The InternetIdentityProvider wrapper and useActor/useInternetIdentity hooks contradict the no-auth constraint.",
+      "evidence": [
+        "frontend/src/main.tsx",
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useActor.ts"
+      ]
+    },
+    {
+      "description": "Problem section includes invented statistical data cards (15 min average time lost, 3x stress multiplier, Rs 2000+ annual cost)",
+      "reason": "REQ-3 specified emotional copy about wasted time and stress but did not provide or request specific statistics or numerical data points.",
+      "evidence": [
+        "frontend/src/components/Problem.tsx"
+      ]
+    },
+    {
+      "description": "caffeine.ai attribution link added to Credits footer",
+      "reason": "Not requested in the build spec. REQ-8 described a minimal footer with team names only.",
+      "evidence": [
+        "frontend/src/components/Credits.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.82,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/Credits.tsx",
+    "frontend/src/components/FutureScope.tsx",
+    "frontend/src/components/Hero.tsx",
+    "frontend/src/components/HowItWorks.tsx",
+    "frontend/src/components/Navbar.tsx",
+    "frontend/src/components/Pricing.tsx",
+    "frontend/src/components/Problem.tsx",
+    "frontend/src/components/Solution.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useIntersectionObserver.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

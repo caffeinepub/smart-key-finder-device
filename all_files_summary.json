@@ -1,0 +1,23 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as the backend entry point with no implemented logic.",
+  "feature_evidence.json": "Feature evidence report mapping landing page feature requirements to their implementing source files, components, test IDs, and confidence levels.",
+  "frontend-file-summaries.txt": "JSON document containing one-sentence descriptions of each frontend source file, summarizing their purpose and key functionality.",
+  "frontend/index.css": "Base Tailwind CSS file defining OKLCH color tokens for light and dark themes, including background, foreground, card, and sidebar variables.",
+  "frontend/index.html": "HTML entry point for the React app titled 'Smart Key Finder Device', mounting the app into a root div and loading the main TSX module.",
+  "frontend/src/App.tsx": "Root React component that composes all landing page sections (Navbar, Hero, Problem, Solution, HowItWorks, Pricing, FutureScope, Credits) separated by neon gradient dividers.",
+  "frontend/src/components/Credits.tsx": "Footer section displaying three team member cards with avatar initials, roles, a caffeine.ai attribution link, and a dynamic copyright year.",
+  "frontend/src/components/FutureScope.tsx": "Section showcasing four planned product features (GPS, LED, Battery Alert, Smart Home) in a responsive grid with status badges and intersection-observer-triggered animations.",
+  "frontend/src/components/Hero.tsx": "Full-viewport hero section featuring a cinematic background image, animated headline 'WE DON'T SEARCH. WE LOCATE.', product tagline, subtext, and a neon CTA button that smooth-scrolls to the How It Works section.",
+  "frontend/src/components/HowItWorks.tsx": "Renders a 4-step 'How It Works' section with animated cards showing the Bluetooth key-finding process, using intersection observer for scroll-triggered fade-in animations.",
+  "frontend/src/components/Navbar.tsx": "Fixed top navigation bar with scroll-aware glass styling, smooth-scroll nav links, and a responsive mobile hamburger menu.",
+  "frontend/src/components/Pricing.tsx": "Displays a single pricing card for the Smart Key Finder at ₹780 with a feature perks list and a competitor price comparison note, animated on scroll.",
+  "frontend/src/components/Problem.tsx": "Section highlighting the problem of losing keys daily, featuring three stat cards (time lost, stress, cost) and bullet-point pain points with scroll-triggered animations.",
+  "frontend/src/components/Solution.tsx": "Presents the Smart Key Finder device with an animated product image and three feature cards (compact, Bluetooth, range), revealed via intersection observer.",
+  "frontend/src/hooks/useActor.ts": "Custom hook that creates and caches an ICP backend actor using React Query, supporting both authenticated (Internet Identity) and anonymous actors, and invalidating dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides a React context and hook for Internet Identity authentication on the ICP platform, managing login, logout, and identity persistence via AuthClient with status tracking.",
+  "frontend/src/hooks/useIntersectionObserver.ts": "Custom React hook that uses IntersectionObserver to track whether a referenced element is visible in the viewport, with configurable threshold, rootMargin, and triggerOnce options.",
+  "frontend/src/index.css": "Global CSS file defining a dark cinematic theme with neon blue accents using Tailwind CSS layers, custom OKLCH CSS variables, and utility classes for glow effects, glassmorphism, and scroll animations.",
+  "frontend/src/main.tsx": "React app entry point that mounts the app with QueryClientProvider for data fetching and InternetIdentityProvider for ICP authentication wrapping the root App component.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the default theme with custom fonts (Orbitron, Space Grotesk), OKLCH-based color tokens for neon/surface/dark palette, and plugins for typography, container queries, and animations.",
+  "project_state.json": "Project state metadata describing a dark-themed single-page React landing app for a Bluetooth key finder device, including feature inventory, architectural notes, image requirements, and versioning info."
+}

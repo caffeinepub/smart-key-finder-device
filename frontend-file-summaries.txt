@@ -1,0 +1,14 @@
+{
+  "frontend/src/index.css": "Global styles for the dark cinematic landing page — defines OKLCH color tokens for near-black background and neon blue accents, imports Orbitron and Space Grotesk fonts, and provides utility classes for glassmorphism, glow effects, scroll animations, and entrance transitions.",
+  "frontend/tailwind.config.js": "Extended Tailwind config adding custom font families (Orbitron display, Space Grotesk body), neon blue and surface color tokens, neon box-shadow utilities, and keyframe animations (fade-up, float, pulse-glow, slide-in) for the cinematic landing page.",
+  "frontend/src/hooks/useIntersectionObserver.ts": "Custom React hook wrapping IntersectionObserver to detect when elements enter the viewport, returning a ref and isVisible boolean to trigger CSS entrance animations.",
+  "frontend/src/components/Navbar.tsx": "Fixed top navigation bar with the Smart Key Finder logo/brand on the left, smooth-scroll nav links on the right, a frosted glass backdrop-filter effect on scroll, and a responsive mobile hamburger menu.",
+  "frontend/src/components/Hero.tsx": "Full-viewport hero section with the hero background image, animated headline \"WE DON'T SEARCH. WE LOCATE.\", product tagline, subtext, and a neon blue CTA button that smooth-scrolls to the How It Works section.",
+  "frontend/src/components/Problem.tsx": "Problem section with emotional copy about lost keys, three stat cards (time lost, stress, cost), a problem icon, and intersection-observer-triggered fade-in animations.",
+  "frontend/src/components/Solution.tsx": "Solution section introducing the Smart Key Finder with a floating animated device render image, three feature cards (compact, Bluetooth, range), spec badges, and entrance animations.",
+  "frontend/src/components/HowItWorks.tsx": "Four-step process section displayed as animated cards with step numbers, icons, and descriptions, plus a desktop flow diagram with connector lines and neon accents.",
+  "frontend/src/components/Pricing.tsx": "Pricing section with a glassmorphism card displaying ₹780 in large neon typography, a perks checklist, and a competitor comparison note.",
+  "frontend/src/components/FutureScope.tsx": "Future Scope section with four feature cards (GPS, LED, Battery Alert, Smart Home) in a responsive grid with status badges and hover glow effects.",
+  "frontend/src/components/Credits.tsx": "Footer/credits section listing the three team members in styled cards, with the caffeine.ai attribution link, dynamic copyright year, and neon accent styling.",
+  "frontend/src/App.tsx": "Root application component composing all landing page sections (Navbar, Hero, Problem, Solution, HowItWorks, Pricing, FutureScope, Credits) with neon dividers between sections."
+}

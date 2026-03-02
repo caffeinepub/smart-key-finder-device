@@ -1,0 +1,177 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Smart Key Finder – Dark Cinematic Startup Landing Page",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create dark cinematic single-page app with neon blue accents, smooth scroll, and entrance animations",
+      "acceptanceCriteria": [
+        "Background is near-black throughout the page",
+        "Neon blue is used consistently for accents, highlights, and interactive elements",
+        "Headings are large, bold, and typographically dominant",
+        "Sections animate in smoothly as the user scrolls",
+        "Smooth scroll is enabled site-wide"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add dark background color (#0a0a0f), neon blue accent color (#00d4ff), smooth scroll behavior (scroll-behavior: smooth), and global typography styles with large bold uppercase headings. Define CSS custom properties for consistent color usage throughout the app."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with custom colors (nearBlack: '#0a0a0f', neonBlue: '#00d4ff') and configure animations for fade-in and slide-up entrance effects."
+        },
+        {
+          "path": "frontend/src/hooks/useIntersectionObserver.ts",
+          "operation": "create",
+          "description": "Create custom hook for Intersection Observer to detect when sections enter viewport and trigger entrance animations (fade-in / slide-up). Return boolean state indicating element visibility."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement Hero section with headline, tagline, subtext, CTA button, and hero background image",
+      "acceptanceCriteria": [
+        "Hero occupies 100vh",
+        "Headline 'WE DON'T SEARCH. WE LOCATE.' is the largest text element on the page",
+        "Tagline and subtext are visible and legible",
+        "CTA button is styled with neon blue and scrolls to How It Works section on click",
+        "Hero background image is displayed"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "create",
+          "description": "Create Hero component with full-viewport height (100vh). Display product name 'Smart Key Finder Device' and tagline 'Never Lose Your Keys Again.' at top. Center large bold headline 'WE DON'T SEARCH. WE LOCATE.' with hero background image frontend/public/assets/generated/hero-bg.dim_1920x1080.png as backdrop. Add subtext 'A low-cost Bluetooth-based key tracking device designed for everyday convenience.' Include neon-blue CTA button 'Discover How It Works' with smooth scroll to How It Works section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Implement Problem section with emotional copy and problem icon",
+      "acceptanceCriteria": [
+        "Problem section is clearly labeled and visually distinct",
+        "Copy addresses wasted time and stress from losing keys",
+        "Key phrases are highlighted in neon blue",
+        "Problem icon is displayed"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Problem.tsx",
+          "operation": "create",
+          "description": "Create Problem section component with dark card or full-width layout. Display emotional copy about wasted time searching for keys and daily stress. Highlight key phrases in neon blue. Include problem icon frontend/public/assets/generated/problem-icon.dim_128x128.png. Apply entrance animation using useIntersectionObserver hook."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Implement Solution section with three feature cards and device image",
+      "acceptanceCriteria": [
+        "Solution section introduces the Smart Key Finder by name",
+        "Three feature attributes are displayed as distinct visual elements",
+        "Device render image is displayed",
+        "Section is visually balanced and premium-looking"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Solution.tsx",
+          "operation": "create",
+          "description": "Create Solution section introducing Smart Key Finder device. Display three feature cards/badges: 'Compact & Lightweight', 'Bluetooth-Enabled', 'Works within 8–10 meters'. Show device image frontend/public/assets/generated/device-render.dim_600x600.png prominently. Use neon blue accents and apply entrance animations."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Implement How It Works section with 4-step process display",
+      "acceptanceCriteria": [
+        "All 4 steps are displayed in correct order",
+        "Each step has a number, title, and icon",
+        "Neon blue is used for step numbering or connector lines",
+        "Layout is clean and visually guides the eye through the process"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HowItWorks.tsx",
+          "operation": "create",
+          "description": "Create How It Works section with 4-step process: Step 1 – Open mobile app, Step 2 – Send Bluetooth signal, Step 3 – Device receives signal, Step 4 – Buzzer activates. Display as horizontal timeline or vertical step cards with neon blue step numbers/connectors and unique icons for each step. Apply entrance animations."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Implement Pricing section with ₹780 price display",
+      "acceptanceCriteria": [
+        "Price ₹780 is displayed in large, bold, neon blue text",
+        "Descriptor text is visible below the price",
+        "Pricing is presented in a styled card",
+        "Section looks premium and intentional"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Pricing.tsx",
+          "operation": "create",
+          "description": "Create Pricing section with centered pricing card displaying ₹780 in large bold neon blue typography. Add descriptor 'Affordable alternative to expensive trackers.' Style with dark glassmorphism or bordered card effect. Apply entrance animation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Implement Future Scope section with four upcoming features in grid layout",
+      "acceptanceCriteria": [
+        "All four future features are listed",
+        "Each feature has a distinct icon and label",
+        "Layout uses a grid that is responsive on mobile",
+        "Neon blue accent is applied to cards"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/FutureScope.tsx",
+          "operation": "create",
+          "description": "Create Future Scope section listing four upcoming features: GPS Integration, LED Indicator, Battery Alert, Smart Home Compatibility. Display as icon + label cards in responsive 2×2 or 4-column grid with neon blue glow or border effects. Apply entrance animations."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Implement Credits section listing team members at page bottom",
+      "acceptanceCriteria": [
+        "Section heading 'Built By' is present",
+        "All three names are displayed correctly",
+        "Section is at the bottom of the page",
+        "Design is minimal and cohesive with the rest of the page"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Credits.tsx",
+          "operation": "create",
+          "description": "Create Credits section with 'Built By' heading displaying team names: Vraj Chaudhary, Daksh Patel, Kavya Chaudhary. Style as minimal footer-style section with subtle separators and muted neon accent typography."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Add fixed navigation bar with product name and smooth-scroll section links",
+      "acceptanceCriteria": [
+        "Navbar is fixed at the top on scroll",
+        "Product name is on the left",
+        "Section links are on the right and function as smooth-scroll anchors",
+        "Navbar background has blur/frosted glass effect"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navbar.tsx",
+          "operation": "create",
+          "description": "Create fixed top navigation bar with 'Smart Key Finder' on left and nav links (Problem, Solution, How It Works, Pricing) on right. Implement smooth-scroll functionality to corresponding sections. Apply semi-transparent dark background with backdrop-filter blur effect on scroll."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire all components into main App: Navbar (fixed), Hero, Problem, Solution, HowItWorks, Pricing, FutureScope, Credits. Apply dark background and ensure sections have IDs matching navbar scroll targets (problem, solution, how-it-works, pricing). Ensure proper layout flow and section spacing."
+        }
+      ]
+    }
+  ]
+}

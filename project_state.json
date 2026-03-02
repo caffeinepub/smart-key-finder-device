@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Dark-themed startup landing page for Smart Key Finder Device — a Bluetooth-based key tracker. Features hero, problem, solution, how-it-works, pricing (₹780), future scope, and credits sections. Styled with neon blue accents on dark background, premium/cinematic tech aesthetic.",
+  "architectural_notes": [
+    "Dark background with neon blue accent color scheme",
+    "Premium cinematic tech-startup visual style",
+    "Smooth scrolling animations throughout",
+    "Minimal text with strong typography emphasis"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Cinematic dark sci-fi abstract background with glowing neon blue light streaks and subtle grid/circuit lines on near-black background (hero-bg.dim_1920x1080.png)\n- Minimalist flat neon blue clock or broken key icon on transparent background representing lost time (problem-icon.dim_128x128.png)\n- 3D-style product render of a small sleek Bluetooth key finder tag device glowing with neon blue light on dark background (device-render.dim_600x600.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-react-landing-app-with-dark-background-0a0a0f-or-similar-near-black-and-neon-blue-00d4ff-or-similar-as-the-primary-accent-color-apply-a-cinematic-tech-startup-aesthetic-throughout-with-strong-typography-large-bold-uppercase-headings-smooth-scroll-behavior-and-subtle-entrance-animations-fade-in-slide-up-as-sections-come-into-view-using-intersection-observer-or-css-transitions",
+      "title": "Create a single-page React landing app with dark background (#0a0a0f or similar near-black) and neon blue (#00d4ff or similar) as the primary accent color. Apply a cinematic, tech-startup aesthetic throughout with strong typography (large, bold, uppercase headings), smooth scroll behavior, and subtle entrance animations (fade-in / slide-up) as sections come into view using Intersection Observer or CSS transitions.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-hero-section-as-the-first-full-viewport-section-display-the-product-name-smart-key-finder-device-and-tagline-never-lose-your-keys-again-at-the-top-center-a-large-bold-headline-we-don-t-search-we-locate-with-the-hero-background-image-hero-bg-dim-1920x1080-png-as-a-cinematic-backdrop-below-the-headline-add-subtext-a-low-cost-bluetooth-based-key-tracking-device-designed-for-everyday-convenience-include-a-prominent-neon-blue-cta-button-labeled-discover-how-it-works-that-smoothly-scrolls-to-the-how-it-works-section",
+      "title": "Implement a Hero section as the first full-viewport section. Display the product name 'Smart Key Finder Device' and tagline 'Never Lose Your Keys Again.' at the top. Center a large bold headline 'WE DON'T SEARCH. WE LOCATE.' with the hero background image (hero-bg.dim_1920x1080.png) as a cinematic backdrop. Below the headline, add subtext: 'A low-cost Bluetooth-based key tracking device designed for everyday convenience.' Include a prominent neon-blue CTA button labeled 'Discover How It Works' that smoothly scrolls to the How It Works section.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-problem-section-that-conveys-the-frustration-of-losing-keys-use-emotional-concise-copy-describing-wasted-time-searching-for-keys-and-the-daily-stress-it-causes-style-with-a-dark-card-or-full-width-layout-using-neon-blue-for-emphasis-on-key-phrases-include-a-relevant-icon-or-illustration-problem-icon-dim-128x128-png",
+      "title": "Implement a Problem section that conveys the frustration of losing keys. Use emotional, concise copy describing wasted time searching for keys and the daily stress it causes. Style with a dark card or full-width layout, using neon blue for emphasis on key phrases. Include a relevant icon or illustration (problem-icon.dim_128x128.png).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-solution-section-introducing-the-smart-key-finder-device-highlight-three-key-attributes-as-visual-feature-cards-or-badges-compact-lightweight-bluetooth-enabled-and-works-within-8-10-meters-display-the-product-device-image-device-render-dim-600x600-png-prominently-alongside-the-feature-highlights",
+      "title": "Implement a Solution section introducing the Smart Key Finder device. Highlight three key attributes as visual feature cards or badges: 'Compact & Lightweight', 'Bluetooth-Enabled', and 'Works within 8–10 meters'. Display the product device image (device-render.dim_600x600.png) prominently alongside the feature highlights.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-how-it-works-section-displaying-a-4-step-numbered-process-step-1-open-mobile-app-step-2-send-bluetooth-signal-step-3-device-receives-signal-step-4-buzzer-activates-present-steps-in-a-horizontal-timeline-or-vertical-step-card-layout-with-neon-blue-step-numbers-connectors-and-a-unique-icon-for-each-step",
+      "title": "Implement a 'How It Works' section displaying a 4-step numbered process: Step 1 – Open mobile app, Step 2 – Send Bluetooth signal, Step 3 – Device receives signal, Step 4 – Buzzer activates. Present steps in a horizontal timeline or vertical step-card layout with neon blue step numbers/connectors and a unique icon for each step.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-pricing-section-that-prominently-displays-the-estimated-cost-of-780-in-large-bold-neon-blue-typography-add-a-short-descriptor-affordable-alternative-to-expensive-trackers-style-as-a-centered-pricing-card-with-a-dark-glassmorphism-or-bordered-card-effect",
+      "title": "Implement a Pricing section that prominently displays the estimated cost of ₹780 in large, bold neon blue typography. Add a short descriptor: 'Affordable alternative to expensive trackers.' Style as a centered pricing card with a dark glassmorphism or bordered card effect.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-future-scope-section-listing-four-upcoming-features-gps-integration-led-indicator-battery-alert-and-smart-home-compatibility-display-each-as-an-icon-label-card-in-a-2-2-or-4-column-responsive-grid-with-subtle-neon-blue-glow-or-border-effects",
+      "title": "Implement a Future Scope section listing four upcoming features: GPS Integration, LED Indicator, Battery Alert, and Smart Home Compatibility. Display each as an icon + label card in a 2×2 or 4-column responsive grid with subtle neon blue glow or border effects.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-credits-section-at-the-bottom-of-the-page-listing-the-team-under-the-heading-built-by-display-the-three-names-vraj-chaudhary-daksh-patel-and-kavya-chaudhary-style-as-a-minimal-footer-style-section-with-subtle-separators-and-muted-neon-accent-typography",
+      "title": "Implement a Credits section at the bottom of the page listing the team under the heading 'Built By'. Display the three names: Vraj Chaudhary, Daksh Patel, and Kavya Chaudhary. Style as a minimal footer-style section with subtle separators and muted neon accent typography.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-fixed-top-navigation-bar-with-the-product-name-smart-key-finder-on-the-left-and-nav-links-problem-solution-how-it-works-pricing-on-the-right-navigation-links-should-smooth-scroll-to-the-corresponding-sections-the-nav-should-have-a-semi-transparent-dark-background-with-a-subtle-blur-effect-backdrop-filter-on-scroll",
+      "title": "Add a fixed top navigation bar with the product name 'Smart Key Finder' on the left and nav links (Problem, Solution, How It Works, Pricing) on the right. Navigation links should smooth-scroll to the corresponding sections. The nav should have a semi-transparent dark background with a subtle blur effect (backdrop-filter) on scroll.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Hero section with bold headline 'WE DON'T SEARCH. WE LOCATE.' and CTA button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Problem section explaining key-loss frustration and wasted time",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Solution section introducing Smart Key Finder features (compact, Bluetooth, 8-10m range)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "How It Works section with 4-step process (app → signal → device → buzzer)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Pricing section showing ₹780 cost",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Future Scope section (GPS, LED, battery alert, smart home)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Credits section with team names (Vraj, Daksh, Kavya)",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Smart Key Finder Device",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
